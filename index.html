@@ -70,6 +70,39 @@
   <link href="https://api.fontshare.com/v2/css?f[]=Sharpie@400,600,800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <link rel="preload" href="assets/sequences/house/frame-0001.jpg" as="image" />
   <link rel="stylesheet" href="styles/main.css" />
+
+  <!-- All-in-One Photo Fix Styles -->
+  <style>
+    .builder-avatar-wrap {
+      margin: 14px auto;
+      width: 118px;
+      height: 118px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+      position: relative;
+      z-index: 2;
+    }
+
+    .builder-avatar,
+    .footer-avatar {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .footer-avatar {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      margin: 0 auto 12px;
+      border: 1.5px solid rgba(255, 255, 255, 0.25);
+    }
+  </style>
+
   <script defer src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
   <script defer src="js/bundle.js"></script>
 </head>
@@ -114,10 +147,10 @@
 
   <main>
     <h1 class="sr-only">Suraj Pal</h1>
-    <img src="assets/MyPhotos/suraj-pal.jpg" class="sr-only" alt="Suraj Pal — Student, Builder and Founder" />
 
     <!-- SEO Content Layer: Hidden visually but crawlable -->
     <div class="sr-only">
+      <img src="assets/MyPhotos/suraj-pal.jpg" alt="Suraj Pal — Student, Builder and Founder" />
       <section id="about-profile">
         <h2>About Suraj Pal</h2>
         <p>Suraj Pal is a student, builder and founder from Delhi, India, with interests spanning artificial intelligence, software development, electronics, embedded systems and creative technology.</p>
@@ -205,6 +238,14 @@
             </article>
             <article class="portrait-chapter final-chapter" data-chapter="6">
               <h2 class="p-chap-label">06 — PRESENT</h2>
+              <div class="builder-avatar-wrap">
+                <img
+                  src="assets/MyPhotos/suraj-pal.jpg"
+                  alt="Suraj Pal — Student, Builder and Founder"
+                  class="builder-avatar"
+                  loading="eager"
+                />
+              </div>
               <p class="p-chap-name">SURAJ PAL</p>
               <p class="p-chap-title">Student · Builder · Founder · Technologist</p>
               <p class="p-chap-footer">Learning continuously. Building relentlessly.</p>
@@ -219,6 +260,12 @@
 
   <footer class="site-footer">
     <div class="footer-content">
+      <img
+        src="assets/MyPhotos/suraj-pal.jpg"
+        alt="Suraj Pal"
+        class="footer-avatar"
+        loading="lazy"
+      />
       <p class="footer-name">Suraj Pal</p>
       <p class="footer-title">Student · Builder · Founder · Technologist</p>
       <p class="footer-location">Delhi, India</p>
