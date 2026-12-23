@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://suraj-pal.vercel.app/sitemap.xml
+Sitemap: https://portfolio-tau-roan-18.vercel.app/sitemap.xml
+
