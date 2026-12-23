@@ -5,10 +5,10 @@
 👤 PERSONAL DETAILS
 • Name          : Suraj Pal (Avi Pal)
 • Gender        : Male
-• Date of Birth : [Add your DOB]
+• Date of Birth : [04/10/2011]
 • Location      : New Kondli, New Delhi - 110096
-• Phone         : [Add your number]
-• Email         : [Add your email]
+• Phone         : [9654784490]
+• Email         : [avipalofficial@gmail.com]
 
 🎓 EDUCATION
 • Class         : Class 9 (Pursuing)
@@ -33,7 +33,7 @@
 
 🌐 LINKS
 • GitHub      : github.com/avi778-web
-• Portfolio   : [Add your live URL]
+• Portfolio   : [portfolio-tau-roan-18.vercel.app]
 
 🎯 INTERESTS
 • Coding, full-stack & AI builds, IoT/electronics, gaming
