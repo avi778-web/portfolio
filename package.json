@@ -1,0 +1,19 @@
+{
+  "name": "suraj-pal-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio static site for Suraj Pal (Avi Pal)",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node scripts/build.js",
+    "lint": "node --check server.js && node --check js/bundle.js && node --check scripts/build.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

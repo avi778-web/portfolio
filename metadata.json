@@ -1,0 +1,8 @@
+{
+  "name": "Remix portfolio",
+  "description": "Imported from GitHub: avi778-web/portfolio",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

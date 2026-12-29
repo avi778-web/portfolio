@@ -1,0 +1,96 @@
+/**
+ * Central configuration for the cinematic experience.
+ * All timing, sequence and cue constants live here. Nothing animation
+ * related should hard-code values that belong in this file.
+ */
+
+export const SEQUENCE = {
+  path: "assets/sequences/house/",
+  frameCount: 240,
+  extension: "jpg",
+  padding: 4,
+  prefix: "frame-"
+};
+
+export const PORTRAIT_SEQUENCE = {
+  path: "assets/sequences/section2/",
+  frameCount: 240,
+  extension: "jpg",
+  padding: 4,
+  prefix: "frame-",
+  /** Section 2 scroll progress where the portrait begins emerging blurred after "WHO'S THERE?". */
+  revealStart: 0.24,
+  /** First fully front-facing frame index (0-based) aligned with Chapter 06 "SURAJ PAL". */
+  lockFrame: 150,
+  /** Section 2 scroll progress where the turnaround clears to 0px blur and locks straight-on. */
+  lockProgress: 0.85,
+  usePhotoRotation: false,
+};
+
+/** Scroll length of the cinematic journey, in viewport heights. */
+export const JOURNEY = {
+  scrollVh: 1050,
+  mobileScrollVh: 700,
+  portraitScrollVh: 860,
+  mobilePortraitScrollVh: 640,
+  /** Poster frame shown before loading completes and under reduced motion. */
+  posterFrame: 1,
+  /** Frames considered "usable" before the loader dismisses itself. */
+  bootstrapFrames: 14,
+  /** Parallel image requests during the background phase. */
+  backgroundConcurrency: 4,
+};
+
+/** Device pixel ratio cap for the canvas renderer. */
+export const MAX_DPR = 1.75;
+/** Cap for the canvas backing-store width, keeps 4K screens sharp and fast. */
+export const MAX_CANVAS_WIDTH = 1920;
+
+/**
+ * Narrative beats over journey progress (0..1).
+ * Each beat fades in around `start` and out around `end`
+ * with `fade` controlling the ramp width.
+ */
+export const BEATS = [
+  { id: "intro", start: 0.0, end: 0.25, fade: 0.05 },
+  { id: "dive", start: 0.35, end: 0.55, fade: 0.05 },
+  { id: "ready", start: 0.65, end: 0.75, fade: 0.05 },
+];
+
+/** Film-chapter labels shown top-right while inside the journey. */
+export const CHAPTERS = [
+  { id: "arrival", label: "01 / ARRIVAL", until: 0.3 },
+  { id: "threshold", label: "02 / THRESHOLD", until: 0.6 },
+  { id: "interior", label: "03 / INTERIOR", until: 0.85 },
+  { id: "digital", label: "04 / DIGITAL", until: 1 },
+];
+
+/**
+ * Audio cue thresholds on specific frames.
+ * Plays forwards when crossing forward, and reversed when crossing backwards.
+ */
+export const AUDIO_CUES = {
+  exteriorMove: { frame: 36, file: "street-wind-sweep.wav", volume: 0.5 },
+  doorOpen: { frame: 105, file: "heavy-studio-door.wav", volume: 0.7 },
+  interiorEntry: { frame: 144, file: "room-reverb-swell.wav", volume: 0.5 },
+  workstationReveal: { frame: 201, file: "digital-power-up-chime.wav", volume: 0.5 },
+  transition: { frame: 238, file: "deep-bass-impact.wav", volume: 0.6 },
+};
+
+export const AUDIO = {
+  ambient: null,
+  ambientVolume: 0.7,
+  folder: "assets/audio/",
+  hysteresis: 0.025,
+};
+
+export const SMOOTH_SCROLL = {
+  /** Lenis / camera lerp factor per 60fps frame. Balanced for silky yet responsive feel. */
+  ease: 0.095,
+  /** Wheel multiplier for desktop mouse wheels. */
+  wheelMultiplier: 0.95,
+  /** Touch inertia catch-up factor per 60fps frame. */
+  touchEase: 0.28,
+  /** Below this delta (px) the value snaps, ends the drift. */
+  epsilon: 0.1,
+};
