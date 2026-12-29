@@ -64,8 +64,8 @@ export const portfolio = {
       status: "Live",
       year: "2026",
       role: "Design & full-stack",
-      url: "https://github.com/avi778-web",
-      website: "https://sk-graphics-pfbw.vercel.app/",
+      url: "sk-graphics.ai.studio",
+      website: "https://sk-graphics.ai.studio",
     },
     {
       name: "Homely Bite",
